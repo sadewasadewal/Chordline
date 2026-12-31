@@ -1,0 +1,6 @@
+{
+  "name": "Chordline",
+  "description": "Webcam hand-tracking air-string musical instrument with low-latency audio samples, custom gesture mappings, and preset saving.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
